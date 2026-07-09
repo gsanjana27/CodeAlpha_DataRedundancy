@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Redundancy Removal System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Data Redundancy Removal System</h1>
+
+<form method="POST">
+
+<label>Name</label>
+<input type="text" name="name" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<h3>{{ message }}</h3>
+
+</div>
+
+</body>
+</html>
